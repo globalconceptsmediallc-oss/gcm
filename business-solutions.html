@@ -1,0 +1,220 @@
+<!-- =========================================================
+Global Concepts Media
+File: business-solutions.html
+Version: 1.0.0
+Status: Development Preview — Not Approved for Production
+Sprint: A Second Set of Eyes — Public Campaign Landing Page
+Purpose: Public informational campaign with five scoped services,
+founder philosophy, offer-interest engagement and contact handoff.
+Tracking: GA4 consent-aware events only. GCM OS/D1 not yet connected.
+No payment processing. No automatic inquiry submission.
+========================================================= -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Second Set of Eyes | Business Growth Solutions | Global Concepts Media</title>
+<meta name="description" content="A fresh perspective on your local marketing. Explore five fixed-price business assessments from Global Concepts Media. Talk with founder Andy Belcher before choosing a service.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://globalconceptsmedia.com/business-solutions">
+<link rel="icon" href="./images/logo.jpg">
+<link rel="stylesheet" href="./styles.css?v=20260812-1">
+<script defer src="./shared.js?v=20260812-1"></script>
+<style>
+.business-page{--ink:#eef4ff; --line:rgba(255,255,255,.16); --cyan:#06b6d4;--violet:#7c3aed;--mint:#22c55e}
+.business-page .intro{padding:82px 0 70px;background:radial-gradient(760px 460px at 85% 0%,rgba(6,182,212,.15),transparent 70%)}
+.business-page .intro-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:center}
+.business-page h1{font-size:clamp(3rem,7vw,5.5rem);max-width:900px;letter-spacing:-.055em;line-height:1.04}
+.business-page .strap{font-size:clamp(1.2rem,2.1vw,1.55rem);color:#fff;max-width:36ch;font-weight:700;line-height:1.45}
+.business-page .intro p{max-width:68ch}
+.business-page .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.business-page .actions a,.business-page button.action{border:0;border-radius:13px;padding:14px 18px;font-weight:850;background:linear-gradient(110deg,#7c3aed,#06b6d4);color:white;cursor:pointer;display:inline-block;text-align:center;min-height:48px}
+.business-page .actions .outline{background:transparent;border:1px solid rgba(255,255,255,.32)}
+.business-page .founder-card,.business-page .offer,.business-page .promise,.business-page .step{background:rgba(255,255,255,.054);border:1px solid var(--line);border-radius:24px;padding:28px}
+.business-page .founder-card{background:linear-gradient(145deg,rgba(124,58,237,.13),rgba(6,182,212,.06))}
+.business-page .founder-card strong{font-size:1.6rem;letter-spacing:-.03em;display:block;color:#fff;margin:10px 0}
+.business-page .founder-card .small{font-size:.92rem}
+.business-page .section-label{font-weight:850;text-transform:uppercase;letter-spacing:.11em;font-size:.78rem;color:#80e4ee;margin-bottom:12px}
+.business-page .head{max-width:790px;margin-bottom:30px}
+.business-page h2{font-size:clamp(2rem,4vw,3.35rem);line-height:1.12}
+.business-page .story p{font-size:1.07rem;max-width:74ch}
+.business-page .quote{font-size:clamp(1.5rem,3vw,2.1rem);color:#fff;font-weight:850;line-height:1.35;margin:20px 0}
+.business-page .offer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.business-page .offer{display:flex;flex-direction:column;gap:12px}
+.business-page .offer:last-child{grid-column:span 2}
+.business-page .offer h3{font-size:1.4rem;line-height:1.22;margin:0}
+.business-page .offer .price{font-size:2.1rem;font-weight:900;color:#fff}
+.business-page .offer .price small{font-size:.85rem;font-weight:500;color:#ccd6eb}
+.business-page .offer ul{margin:0 0 8px;padding-left:21px;color:#cfdbf0}
+.business-page .offer li{margin:5px 0}
+.business-page .offer .action{margin-top:auto;align-self:flex-start}
+.business-page .offer details{border-top:1px solid var(--line);padding-top:12px}
+.business-page .offer summary{cursor:pointer;color:#7ce7f2;font-weight:800}
+.business-page .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.business-page .step strong{font-size:1.1rem;color:white}
+.business-page .step .num{font-weight:900;color:#67dce9}
+.business-page .promise{max-width:850px;margin:auto;text-align:center;background:linear-gradient(145deg,rgba(6,182,212,.09),rgba(124,58,237,.09))}
+.business-page .promise h2{margin-bottom:18px}
+.business-page .notice{font-size:.9rem;color:#c8d6ee}
+.business-page .bottom{padding-bottom:100px}
+.business-page [hidden]{display:none!important}
+@media(max-width:900px){.business-page .intro-grid{grid-template-columns:1fr}.business-page .steps{grid-template-columns:1fr}}
+@media(max-width:690px){.business-page .offer-grid{grid-template-columns:1fr}.business-page .offer:last-child{grid-column:auto}.business-page .founder-card,.business-page .offer,.business-page .promise,.business-page .step{padding:22px}.business-page .intro{padding-top:56px}}
+</style>
+</head>
+<body class="business-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main id="main">
+<section class="intro">
+  <div class="container intro-grid">
+    <div>
+      <p class="section-label">Global Concepts Media · Est. 2017</p>
+      <h1>A Second Set of Eyes.<br><span class="grad">A Clearer Way Forward.</span></h1>
+      <p class="strap">You do what you do best. Let me help you do it better.</p>
+      <p class="subhead">Sometimes, all it takes is a second set of eyes to see 20/20 again. Explore practical, fixed-price services built around real business questions—not a sales pitch for a bigger marketing budget.</p>
+      <div class="actions">
+        <a href="#services">Explore the services</a>
+        <a href="#founder" class="outline">Meet Andy</a>
+      </div>
+    </div>
+    <aside class="founder-card" aria-label="GCM philosophy">
+      <p class="section-label">Our philosophy</p>
+      <strong>Find the leak.<br>Fix the leak.<br>Prove the result.</strong>
+      <p>Evidence before assumptions. Clear recommendations. A commitment to transparency at every step.</p>
+      <p class="small">You own the findings. You decide what happens next.</p>
+    </aside>
+  </div>
+</section>
+<section class="section section-alt story" id="founder">
+  <div class="container">
+    <p class="section-label">A personal note from our founder</p>
+    <div class="head"><h2>Different by design. Personal by choice.</h2></div>
+    <p>Thought you could do it all? Most business owners have been there. You started a business to do the work you know best—and somehow you also became responsible for the website, the advertising, the follow-up and the numbers. How did that work out in 2026?</p>
+    <p>My name is Andy Belcher. After a long career in sales, sales management and business consulting, I founded Global Concepts Media in 2017 with a simple objective: to be different.</p>
+    <p>I spend time learning how my clients' businesses actually operate. For me, it's about quality, not quantity. When a client asks, “Can you do that?” my answer has often been, “For you, I can.” Then I do the work to understand the problem, identify the opportunity and prove the outcome.</p>
+    <p class="quote">Not every business needs a new website, a larger advertising budget or a complete overhaul.</p>
+    <p>Sometimes you need a fresh perspective on what is already working—and what could work better. That is why we offer focused assessments you can choose one at a time, with no ongoing commitment.</p>
+    <p><strong>Make 2027 the year you focus on what you do best.</strong> I'll help you take a clearer look at the rest.</p>
+    <p><strong>Andy Belcher</strong><br>Founder, Global Concepts Media</p>
+  </div>
+</section>
+<section class="section" id="services">
+  <div class="container">
+    <div class="head">
+      <p class="section-label">Business Growth Solutions</p>
+      <h2>Where could your business use a second set of eyes?</h2>
+      <p>Choose an assessment that fits your current question. Each includes a personal discussion, documented findings and recommendations you can act on—whether or not you hire us for additional work.</p>
+    </div>
+    <div class="offer-grid">
+      <article class="offer" id="google-profile" data-offer="google-profile" data-name="Google Business Profile Assessment">
+        <p class="section-label">Local discovery</p><h3>Google Business Profile Assessment</h3>
+        <div class="price">$99 <small>one-time</small></div>
+        <p>Are nearby customers finding, understanding and trusting your business?</p>
+        <details><summary>See what's included</summary><ul><li>Profile completeness and accuracy review</li><li>Local visibility and review signals</li><li>Comparison with three nearby competitors</li><li>Prioritized improvement recommendations</li></ul></details>
+        <button type="button" class="action interest" data-offer="google-profile">I'm interested</button>
+      </article>
+      <article class="offer" id="website-leads" data-offer="website-leads" data-name="Website & Lead Generation Assessment">
+        <p class="section-label">Conversion</p><h3>Website &amp; Lead Generation Assessment</h3>
+        <div class="price">$149 <small>one-time</small></div>
+        <p>See where website visitors may struggle to become real inquiries.</p>
+        <details><summary>See what's included</summary><ul><li>Mobile and desktop experience</li><li>Basic technical performance and search visibility</li><li>Inquiry paths, forms and calls to action</li><li>Evidence-based improvement recommendations</li></ul></details>
+        <button type="button" class="action interest" data-offer="website-leads">I'm interested</button>
+      </article>
+      <article class="offer" id="competitors" data-offer="competitors" data-name="Competitive Intelligence Report">
+        <p class="section-label">Market position</p><h3>Competitive Intelligence Report</h3>
+        <div class="price">$149 <small>one-time</small></div>
+        <p>Understand how your business compares and where it can stand apart.</p>
+        <details><summary>See what's included</summary><ul><li>Three relevant competitors</li><li>Observable visibility and positioning differences</li><li>Publicly visible marketing activities</li><li>Opportunities for differentiation</li></ul></details>
+        <button type="button" class="action interest" data-offer="competitors">I'm interested</button>
+      </article>
+      <article class="offer" id="advertising" data-offer="advertising" data-name="Advertising Performance Assessment">
+        <p class="section-label">Accountability</p><h3>Advertising Performance Assessment</h3>
+        <div class="price">$199 <small>one-time</small></div>
+        <p>Make better decisions about what your advertising is really producing.</p>
+        <details><summary>See what's included</summary><ul><li>Campaign messages and landing destinations</li><li>Current measurement and call attribution</li><li>Reporting and customer journey review</li><li>Prioritized recommendations</li></ul><p class="notice">Verified performance findings require customer-provided records or authorized account access.</p></details>
+        <button type="button" class="action interest" data-offer="advertising">I'm interested</button>
+      </article>
+      <article class="offer" id="growth" data-offer="growth" data-name="Comprehensive Business Growth Assessment">
+        <p class="section-label">Broader perspective</p><h3>Comprehensive Business Growth Assessment</h3>
+        <div class="price">$249 <small>one-time</small></div>
+        <p>A focused executive assessment to identify where to concentrate next—not a substitute for our more detailed 90-Day Growth Review.</p>
+        <details><summary>See what's included</summary><ul><li>Website and local presence overview</li><li>Competitive positioning overview</li><li>Customer acquisition opportunities</li><li>Five prioritized findings and next-step recommendations</li></ul><p class="notice">For a full 30/60/90-day roadmap with measurement planning, see our <a href="./growth-review.html"><u>90-Day Growth Review™</u></a>.</p></details>
+        <button type="button" class="action interest" data-offer="growth">I'm interested</button>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="container">
+    <div class="head"><p class="section-label">What happens next</p><h2>A conversation first. Then a clear agreement.</h2></div>
+    <div class="steps">
+      <div class="step"><p class="num">01</p><strong>Tell me what interests you.</strong><p>Choose a service and share a little about your business.</p></div>
+      <div class="step"><p class="num">02</p><strong>We'll talk personally.</strong><p>I'll listen, confirm the right scope and explain exactly what you'll receive.</p></div>
+      <div class="step"><p class="num">03</p><strong>Approve, then begin.</strong><p>After we agree in writing, payment is collected before work begins. No commitment to ongoing services.</p></div>
+    </div>
+  </div>
+</section>
+<section class="section bottom" id="request">
+  <div class="container">
+    <div class="promise">
+      <p class="section-label">Let's start with trust</p>
+      <h2>No pressure. No guessing. 100% transparency.</h2>
+      <p>I believe a successful business relationship begins with a conversation, not a credit card. You won't be asked to pay before we've spoken and agreed on the right service for your business.</p>
+      <p id="selectedService" role="status" aria-live="polite">Choose a service above or tell me about your business.</p>
+      <div class="actions" style="justify-content:center">
+        <a id="emailInquiry" href="mailto:andy@globalconceptsmedia.com?subject=Business%20Growth%20Solutions%20Inquiry">Email Andy about this service</a>
+        <a class="outline" href="./contact.html">Visit our contact page</a>
+      </div>
+      <p class="notice" style="margin-top:16px">This preview uses your email application to send an inquiry. It does not silently collect or submit contact information. Automated GCM OS lead capture is planned for a later tested phase.</p>
+    </div>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+<script>
+/* =========================================================
+GCM Business Solutions — Page Interaction
+Version: 1.0.0 | Status: Development Preview
+Tracks explicit engagement only when GA4 gtag is available.
+No visitor identity is recorded client-side.
+========================================================= */
+(function () {
+  const campaignKeys = ["utm_source","utm_medium","utm_campaign","utm_content"];
+  const params = new URLSearchParams(location.search);
+  const campaign = {};
+  for (const key of campaignKeys) {
+    const val = params.get(key);
+    if (val && val.length < 100) campaign[key] = val;
+  }
+  function event(name, data) {
+    if (typeof window.gtag !== "function") return;
+    window.gtag("event", name, Object.assign({campaign_name:"second_set_of_eyes_2027"},campaign,data));
+  }
+  document.querySelectorAll(".offer details").forEach(function (details) {
+    details.addEventListener("toggle", function () {
+      if (details.open) event("gcm_offer_details_opened", {offer_id:details.closest(".offer").dataset.offer});
+    });
+  });
+  document.querySelectorAll(".interest").forEach(function (button) {
+    button.addEventListener("click", function () {
+      const card = button.closest(".offer");
+      const id = card.dataset.offer;
+      const name = card.dataset.name;
+      document.getElementById("selectedService").textContent = "I'm interested in: " + name;
+      const subject = "Business Growth Solutions — " + name;
+      const body = "Hi Andy,\n\nI'm interested in the " + name + ". Please contact me to discuss my business and the next steps.\n\nBusiness name:\nWebsite:\nBest way to reach me:\n\nThank you.";
+      document.getElementById("emailInquiry").href = "mailto:andy@globalconceptsmedia.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      event("gcm_offer_interest_clicked", {offer_id:id});
+      document.getElementById("request").scrollIntoView({behavior:"smooth",block:"start"});
+    });
+  });
+  document.getElementById("emailInquiry").addEventListener("click", function () {
+    const selected = document.getElementById("selectedService").textContent;
+    event("gcm_inquiry_email_clicked", {selected_service:selected.slice(0,80)});
+  });
+})();
+</script>
+</body>
+</html>
