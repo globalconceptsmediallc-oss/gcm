@@ -1,12 +1,12 @@
 <!-- =========================================================
 Global Concepts Media
 File: business-solutions.html
-Version: 1.0.0
+Version: 1.1.0
 Status: Development Preview — Not Approved for Production
 Sprint: A Second Set of Eyes — Public Campaign Landing Page
 Purpose: Public informational campaign with five scoped services,
 founder philosophy, offer-interest engagement and contact handoff.
-Tracking: GA4 consent-aware events only. GCM OS/D1 not yet connected.
+Tracking: Not active in this review preview. GCM OS/D1 not connected.
 No payment processing. No automatic inquiry submission.
 ========================================================= -->
 <!doctype html>
@@ -17,89 +17,29 @@ No payment processing. No automatic inquiry submission.
 <title>A Second Set of Eyes | Business Growth Solutions | Global Concepts Media</title>
 <meta name="description" content="A fresh perspective on your local marketing. Explore five fixed-price business assessments from Global Concepts Media. Talk with founder Andy Belcher before choosing a service.">
 <meta name="robots" content="noindex, nofollow">
-<link rel="canonical" href="https://globalconceptsmedia.com/business-solutions">
+<link rel="canonical" href="https://globalconceptsmedia.com/business-solutions.html">
 <link rel="icon" href="./images/logo.jpg">
-<link rel="stylesheet" href="./styles.css?v=20260812-1">
-<script defer src="./shared.js?v=20260812-1"></script>
+
 <style>
-.business-page{--ink:#eef4ff; --line:rgba(255,255,255,.16); --cyan:#06b6d4;--violet:#7c3aed;--mint:#22c55e}
-.business-page .intro{padding:82px 0 70px;background:radial-gradient(760px 460px at 85% 0%,rgba(6,182,212,.15),transparent 70%)}
-.business-page .intro-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:center}
-.business-page h1{font-size:clamp(3rem,7vw,5.5rem);max-width:900px;letter-spacing:-.055em;line-height:1.04}
-.business-page .strap{font-size:clamp(1.2rem,2.1vw,1.55rem);color:#fff;max-width:36ch;font-weight:700;line-height:1.45}
-.business-page .intro p{max-width:68ch}
-.business-page .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.business-page .actions a,.business-page button.action{border:0;border-radius:13px;padding:14px 18px;font-weight:850;background:linear-gradient(110deg,#7c3aed,#06b6d4);color:white;cursor:pointer;display:inline-block;text-align:center;min-height:48px}
-.business-page .actions .outline{background:transparent;border:1px solid rgba(255,255,255,.32)}
-.business-page .founder-card,.business-page .offer,.business-page .promise,.business-page .step{background:rgba(255,255,255,.054);border:1px solid var(--line);border-radius:24px;padding:28px}
-.business-page .founder-card{background:linear-gradient(145deg,rgba(124,58,237,.13),rgba(6,182,212,.06))}
-.business-page .founder-card strong{font-size:1.6rem;letter-spacing:-.03em;display:block;color:#fff;margin:10px 0}
-.business-page .founder-card .small{font-size:.92rem}
-.business-page .section-label{font-weight:850;text-transform:uppercase;letter-spacing:.11em;font-size:.78rem;color:#80e4ee;margin-bottom:12px}
-.business-page .head{max-width:790px;margin-bottom:30px}
-.business-page h2{font-size:clamp(2rem,4vw,3.35rem);line-height:1.12}
-.business-page .story p{font-size:1.07rem;max-width:74ch}
-.business-page .quote{font-size:clamp(1.5rem,3vw,2.1rem);color:#fff;font-weight:850;line-height:1.35;margin:20px 0}
-.business-page .offer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.business-page .offer{display:flex;flex-direction:column;gap:12px}
-.business-page .offer:last-child{grid-column:span 2}
-.business-page .offer h3{font-size:1.4rem;line-height:1.22;margin:0}
-.business-page .offer .price{font-size:2.1rem;font-weight:900;color:#fff}
-.business-page .offer .price small{font-size:.85rem;font-weight:500;color:#ccd6eb}
-.business-page .offer ul{margin:0 0 8px;padding-left:21px;color:#cfdbf0}
-.business-page .offer li{margin:5px 0}
-.business-page .offer .action{margin-top:auto;align-self:flex-start}
-.business-page .offer details{border-top:1px solid var(--line);padding-top:12px}
-.business-page .offer summary{cursor:pointer;color:#7ce7f2;font-weight:800}
-.business-page .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.business-page .step strong{font-size:1.1rem;color:white}
-.business-page .step .num{font-weight:900;color:#67dce9}
-.business-page .promise{max-width:850px;margin:auto;text-align:center;background:linear-gradient(145deg,rgba(6,182,212,.09),rgba(124,58,237,.09))}
-.business-page .promise h2{margin-bottom:18px}
-.business-page .notice{font-size:.9rem;color:#c8d6ee}
-.business-page .bottom{padding-bottom:100px}
-.business-page [hidden]{display:none!important}
-@media(max-width:900px){.business-page .intro-grid{grid-template-columns:1fr}.business-page .steps{grid-template-columns:1fr}}
-@media(max-width:690px){.business-page .offer-grid{grid-template-columns:1fr}.business-page .offer:last-child{grid-column:auto}.business-page .founder-card,.business-page .offer,.business-page .promise,.business-page .step{padding:22px}.business-page .intro{padding-top:56px}}
+:root{--navy:#142b40;--navy-dark:#102235;--orange:#b94b2c;--orange-dark:#913719;--cream:#f8f4ed;--white:#fff;--ink:#152b3c;--muted:#4d5d68;--line:#dcdedc;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65;font-size:16px}a{color:inherit}button{font:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #e78750;outline-offset:5px}.container{max-width:var(--max);width:calc(100% - 64px);margin:auto}.skip-link{position:absolute;top:-70px;left:16px;color:white;background:var(--navy);padding:12px;z-index:20}.skip-link:focus{top:8px}
+.campaign-header{background:white;border-bottom:1px solid #e2ded7}.header-inner{display:flex;align-items:center;justify-content:space-between;min-height:86px;gap:20px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:15px;font-weight:800;line-height:1.25}.brand img{width:54px;height:54px;object-fit:contain;border-radius:5px}.brand span small{font-size:11px;color:var(--muted);font-weight:400;display:block;margin-top:4px}.header-links{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:700}.header-links a{text-decoration:none}.header-links a:hover{text-decoration:underline}.header-links .nav-cta{border:1px solid var(--navy);padding:11px 17px}
+.intro{padding:62px 0 72px;overflow:hidden}.intro-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center}.intro-copy{padding:14px 0}.section-label{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-dark);margin:0 0 14px}.intro h1{font-size:clamp(3.4rem,5.9vw,6rem);letter-spacing:-.065em;line-height:.98;margin:0 0 22px;font-weight:800}.intro .challenge{display:block;margin-top:17px;color:var(--orange);font-size:.73em;letter-spacing:-.055em}.intro .strap{font-size:clamp(1.35rem,2.2vw,1.9rem);line-height:1.3;font-weight:750;max-width:30ch;margin:0 0 16px}.subhead{color:var(--muted);font-size:1.1rem;max-width:54ch;margin:0}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.actions a,button.action{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 23px;border:1px solid var(--orange);background:var(--orange);color:white;font-weight:750;text-decoration:none;cursor:pointer;border-radius:3px;line-height:1.3;transition:background .15s}.actions a:hover,button.action:hover{background:var(--orange-dark);border-color:var(--orange-dark)}.actions .outline{border-color:var(--navy);background:transparent;color:var(--navy)}.actions .outline:hover{background:var(--navy);color:white}.hero-figure{margin:0;position:relative;isolation:isolate}.hero-figure:before{content:"";position:absolute;inset:17px -17px -17px 17px;background:#d3b99b;z-index:-1}.hero-figure img{display:block;width:100%;height:clamp(430px,47vw,570px);object-fit:cover;object-position:center 63%}.hero-label{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(16,34,53,.93));color:white;padding:65px 24px 23px}.hero-label strong{font-family:Georgia,serif;font-size:clamp(1.5rem,2.4vw,2.2rem);font-weight:400;line-height:1.2;display:block}
+.philosophy{background:var(--navy);color:white;padding:25px 0}.philosophy-inner{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;align-items:center;gap:15px}.philosophy-inner div{font-size:clamp(1rem,2vw,1.5rem);font-weight:800;border-right:1px solid #466074}.philosophy-inner div:last-child{border:0}.philosophy span{color:#f1a17f}
+.section{padding:75px 0}.section-alt{background:white}.head{max-width:780px;margin-bottom:34px}h2{font-size:clamp(2rem,4vw,3.4rem);letter-spacing:-.05em;line-height:1.08;margin:0 0 18px}h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.025em;margin:0}p{margin:0 0 15px}.head p:not(.section-label){color:var(--muted);font-size:1.08rem}.story-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px;align-items:start}.story .founder-intro{position:sticky;top:30px}.story .quote{border-left:4px solid var(--orange);padding:10px 0 10px 22px;font-family:Georgia,serif;font-size:clamp(1.5rem,2.4vw,2.2rem);line-height:1.3;color:var(--navy);margin:25px 0}.story .letter p{font-size:1.08rem;max-width:72ch}.signature{margin-top:25px!important;border-top:1px solid var(--line);padding-top:18px}.signature strong{font-family:Georgia,serif;font-style:italic;font-size:1.8rem;font-weight:400}
+.offer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.offer{background:white;border:1px solid var(--line);border-top:4px solid var(--navy);padding:28px;display:flex;flex-direction:column;gap:11px;min-width:0}.offer p{margin:0;color:var(--muted)}.offer .section-label{color:var(--orange-dark);margin:0}.offer:last-child{grid-column:span 2;background:var(--navy);color:white;border-color:var(--navy);border-top-color:var(--orange);padding:32px}.offer:last-child p,.offer:last-child ul,.offer:last-child .price small{color:#dbe4eb}.offer:last-child .section-label,.offer:last-child summary{color:#ffc6a8}.offer:last-child details{border-color:#486075}.offer .price{font-size:2.6rem;letter-spacing:-.05em;line-height:1.1;font-weight:800}.price small{font-size:.85rem;font-weight:400;letter-spacing:0;color:var(--muted)}.offer details{border-top:1px solid var(--line);padding-top:12px;margin:5px 0 9px}.offer summary{cursor:pointer;color:var(--orange-dark);font-weight:750}.offer ul{padding-left:21px;margin:10px 0;color:var(--muted)}.offer li{margin:5px 0}.offer .action{margin-top:auto;align-self:flex-start}.offer.selected{outline:3px solid var(--orange);outline-offset:2px}.notice{font-size:.88rem!important;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.step{padding:20px 0 0;border-top:2px solid var(--orange)}.step strong{display:block;font-size:1.2rem;line-height:1.3;margin-bottom:10px}.step p:not(.num){color:var(--muted)}.step .num{color:var(--orange-dark);font-weight:800;font-size:1.15rem}.bottom{background:var(--navy-dark);color:white}.promise{max-width:800px;margin:auto;text-align:center}.promise .section-label{color:#ffc6a8}.promise p{color:#e2ebf1}.promise .actions{justify-content:center}.promise .outline{color:white;border-color:#9eb0bf}.promise .outline:hover{background:white;color:var(--navy)}.promise .notice{color:#c6d5e1}.promise #selectedService{font-weight:800;padding:15px 16px;border:1px solid #536b7e;background:#203a50;margin-top:27px}.campaign-footer{background:#0c1a28;color:#d7e0e8;font-size:13px;padding:21px 0}.footer-inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px}.footer-inner a{margin-left:15px}
+@media(max-width:880px){.intro-grid{gap:30px}.intro h1{font-size:clamp(3rem,6vw,4.8rem)}.hero-figure img{height:480px}.story-layout{gap:35px}.header-links{gap:14px}}
+@media(max-width:680px){.container{width:calc(100% - 36px)}.header-inner{min-height:72px}.brand img{width:44px;height:44px}.brand{font-size:13px}.brand span small{display:none}.header-links a:not(.nav-cta){display:none}.header-links .nav-cta{padding:9px 12px;font-size:12px}.intro{padding:36px 0 48px}.intro-grid,.story-layout,.offer-grid,.steps{grid-template-columns:1fr}.intro h1{font-size:clamp(3.1rem,12vw,4.6rem)}.hero-figure{margin-right:10px}.hero-figure:before{inset:10px -10px -10px 10px}.hero-figure img{height:365px}.philosophy{padding:18px 0}.philosophy-inner{gap:7px}.philosophy-inner div{font-size:.88rem;line-height:1.35;padding:0 5px}.section{padding:50px 0}.story .founder-intro{position:static}.offer:last-child{grid-column:auto;padding:23px}.offer{padding:23px}.steps{gap:14px}.footer-inner a{margin:0 14px 0 0}.actions a{flex:1 1 auto}.intro-copy{padding:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body class="business-page">
 <a class="skip-link" href="#main">Skip to content</a>
-<div id="site-header"></div>
+<header class="campaign-header"><div class="container header-inner"><a class="brand" href="./index.html"><img src="./images/logo.jpg" alt=""><span>Global Concepts Media<small>Marketing &amp; Business Consulting</small></span></a><nav class="header-links" aria-label="Main navigation"><a href="#services">Services</a><a href="#founder">Meet Andy</a><a href="#request" class="nav-cta">Let's talk</a></nav></div></header>
 <main id="main">
-<section class="intro">
-  <div class="container intro-grid">
-    <div>
-      <p class="section-label">Global Concepts Media · Est. 2017</p>
-      <h1>A Second Set of Eyes.<br><span class="grad">A Clearer Way Forward.</span></h1>
-      <p class="strap">You do what you do best. Let me help you do it better.</p>
-      <p class="subhead">Sometimes, all it takes is a second set of eyes to see 20/20 again. Explore practical, fixed-price services built around real business questions—not a sales pitch for a bigger marketing budget.</p>
-      <div class="actions">
-        <a href="#services">Explore the services</a>
-        <a href="#founder" class="outline">Meet Andy</a>
-      </div>
-    </div>
-    <aside class="founder-card" aria-label="GCM philosophy">
-      <p class="section-label">Our philosophy</p>
-      <strong>Find the leak.<br>Fix the leak.<br>Prove the result.</strong>
-      <p>Evidence before assumptions. Clear recommendations. A commitment to transparency at every step.</p>
-      <p class="small">You own the findings. You decide what happens next.</p>
-    </aside>
-  </div>
-</section>
-<section class="section section-alt story" id="founder">
-  <div class="container">
-    <p class="section-label">A personal note from our founder</p>
-    <div class="head"><h2>Different by design. Personal by choice.</h2></div>
-    <p>Thought you could do it all? Most business owners have been there. You started a business to do the work you know best—and somehow you also became responsible for the website, the advertising, the follow-up and the numbers. How did that work out in 2026?</p>
-    <p>My name is Andy Belcher. After a long career in sales, sales management and business consulting, I founded Global Concepts Media in 2017 with a simple objective: to be different.</p>
-    <p>I spend time learning how my clients' businesses actually operate. For me, it's about quality, not quantity. When a client asks, “Can you do that?” my answer has often been, “For you, I can.” Then I do the work to understand the problem, identify the opportunity and prove the outcome.</p>
-    <p class="quote">Not every business needs a new website, a larger advertising budget or a complete overhaul.</p>
-    <p>Sometimes you need a fresh perspective on what is already working—and what could work better. That is why we offer focused assessments you can choose one at a time, with no ongoing commitment.</p>
-    <p><strong>Make 2027 the year you focus on what you do best.</strong> I'll help you take a clearer look at the rest.</p>
-    <p><strong>Andy Belcher</strong><br>Founder, Global Concepts Media</p>
-  </div>
-</section>
+<section class="intro"><div class="container intro-grid"><div class="intro-copy"><p class="section-label">A Second Set of Eyes · 2027</p><h1>Thought you could do it all?<span class="challenge">How did that work out in 2026?</span></h1><p class="strap">Make 2027 the year you focus on what you do best.</p><p class="subhead">Let me help you find where your marketing is leaking opportunities, fix what matters and show you the results. Practical, one-time assessments from $99. No long-term commitment.</p><div class="actions"><a href="#services">Explore the offers</a><a href="#founder" class="outline">Meet Andy</a></div></div><figure class="hero-figure"><img src="./images/second-set-of-eyes-2027.jpg" alt="Reading glasses resting on a business performance report" width="920" height="1150" fetchpriority="high"><figcaption class="hero-label"><strong>Sometimes, all it takes is a second set of eyes to see 20/20 again.</strong></figcaption></figure></div></section><div class="philosophy"><div class="container philosophy-inner"><div>Find the <span>leak.</span></div><div>Fix the <span>leak.</span></div><div>Prove the <span>result.</span></div></div></div>
+
 <section class="section" id="services">
   <div class="container">
     <div class="head">
@@ -146,6 +86,7 @@ No payment processing. No automatic inquiry submission.
     </div>
   </div>
 </section>
+<section class="section section-alt story" id="founder"><div class="container story-layout"><div class="founder-intro"><p class="section-label">A personal note from our founder</p><h2>Different by design.<br>Personal by choice.</h2><p class="quote">You do what you do best. Let me help you do it better.</p></div><div class="letter"><p>My name is Andy Belcher. After a long career in sales, sales management and business consulting, I founded Global Concepts Media in 2017 with a simple objective: to be different.</p><p>I spend time in my clients' businesses, learning how they actually operate. For me, it's about quality, not quantity. When a client asks, “Can you do that?” my answer has often been, “For you, I can.”</p><p>Then I get to work finding the leak, fixing the leak and proving the outcome, with 100% transparency.</p><p>Not every business needs a new website, a larger advertising budget or a complete overhaul. You may simply need a fresh perspective on what is already working, and where you could improve.</p><p>That's why we're offering focused, one-time assessments. Let's talk about your business, identify the right service and determine what will make a difference for you.</p><p class="signature"><strong>Andy Belcher</strong><br>Founder, Global Concepts Media · Est. 2017</p></div></div></section>
 <section class="section section-alt">
   <div class="container">
     <div class="head"><p class="section-label">What happens next</p><h2>A conversation first. Then a clear agreement.</h2></div>
@@ -167,53 +108,26 @@ No payment processing. No automatic inquiry submission.
         <a id="emailInquiry" href="mailto:andy@globalconceptsmedia.com?subject=Business%20Growth%20Solutions%20Inquiry">Email Andy about this service</a>
         <a class="outline" href="./contact.html">Visit our contact page</a>
       </div>
-      <p class="notice" style="margin-top:16px">This preview uses your email application to send an inquiry. It does not silently collect or submit contact information. Automated GCM OS lead capture is planned for a later tested phase.</p>
+      <p class="notice" style="margin-top:16px">Your email application will open with a message about the service you selected. Nothing is submitted until you send it.</p>
     </div>
   </div>
 </section>
 </main>
-<div id="site-footer"></div>
+<footer class="campaign-footer"><div class="container footer-inner"><span>© 2027 Global Concepts Media</span><div><a href="./index.html">Main website</a><a href="./case-studies.html">Case studies</a><a href="./privacy.html">Privacy</a></div></div></footer>
 <script>
-/* =========================================================
-GCM Business Solutions — Page Interaction
-Version: 1.0.0 | Status: Development Preview
-Tracks explicit engagement only when GA4 gtag is available.
-No visitor identity is recorded client-side.
-========================================================= */
-(function () {
-  const campaignKeys = ["utm_source","utm_medium","utm_campaign","utm_content"];
-  const params = new URLSearchParams(location.search);
-  const campaign = {};
-  for (const key of campaignKeys) {
-    const val = params.get(key);
-    if (val && val.length < 100) campaign[key] = val;
-  }
-  function event(name, data) {
-    if (typeof window.gtag !== "function") return;
-    window.gtag("event", name, Object.assign({campaign_name:"second_set_of_eyes_2027"},campaign,data));
-  }
-  document.querySelectorAll(".offer details").forEach(function (details) {
-    details.addEventListener("toggle", function () {
-      if (details.open) event("gcm_offer_details_opened", {offer_id:details.closest(".offer").dataset.offer});
-    });
-  });
-  document.querySelectorAll(".interest").forEach(function (button) {
-    button.addEventListener("click", function () {
-      const card = button.closest(".offer");
-      const id = card.dataset.offer;
-      const name = card.dataset.name;
-      document.getElementById("selectedService").textContent = "I'm interested in: " + name;
-      const subject = "Business Growth Solutions — " + name;
-      const body = "Hi Andy,\n\nI'm interested in the " + name + ". Please contact me to discuss my business and the next steps.\n\nBusiness name:\nWebsite:\nBest way to reach me:\n\nThank you.";
-      document.getElementById("emailInquiry").href = "mailto:andy@globalconceptsmedia.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-      event("gcm_offer_interest_clicked", {offer_id:id});
-      document.getElementById("request").scrollIntoView({behavior:"smooth",block:"start"});
-    });
-  });
-  document.getElementById("emailInquiry").addEventListener("click", function () {
-    const selected = document.getElementById("selectedService").textContent;
-    event("gcm_inquiry_email_clicked", {selected_service:selected.slice(0,80)});
-  });
+/* GCM Business Solutions | v1.1.0 | Preview: offer selection and email handoff only. */
+(function(){
+ const service=document.getElementById("selectedService");
+ const email=document.getElementById("emailInquiry");
+ function select(card){
+  document.querySelectorAll(".offer").forEach(c=>c.classList.toggle("selected",c===card));
+  document.querySelectorAll(".interest").forEach(b=>b.setAttribute("aria-pressed",String(b.closest(".offer")===card)));
+  const name=card.dataset.name;
+  service.textContent="I'm interested in: "+name;
+  email.href="mailto:andy@globalconceptsmedia.com?subject="+encodeURIComponent("Business Growth Solutions — "+name)+"&body="+encodeURIComponent("Hi Andy,\n\nI'm interested in the "+name+". Please contact me to discuss my business and next steps.\n\nBusiness name:\nWebsite:\nBest way to reach me:\n\nThank you.");
+  document.getElementById("request").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
+ }
+ document.querySelectorAll(".interest").forEach(b=>{b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>select(b.closest(".offer")));});
 })();
 </script>
 </body>
