@@ -1,13 +1,13 @@
 <!-- =========================================================
 Global Concepts Media
 File: business-solutions.html
-Version: 1.1.0
+Version: 1.2.0
 Status: Development Preview — Not Approved for Production
 Sprint: A Second Set of Eyes — Public Campaign Landing Page
 Purpose: Public informational campaign with five scoped services,
 founder philosophy, offer-interest engagement and contact handoff.
-Tracking: Not active in this review preview. GCM OS/D1 not connected.
-No payment processing. No automatic inquiry submission.
+Tracking: Inquiry attribution staged for controlled testing only.
+No payment processing. Public inquiry form remains hidden.
 ========================================================= -->
 <!doctype html>
 <html lang="en">
@@ -32,6 +32,8 @@ No payment processing. No automatic inquiry submission.
 @media(max-width:880px){.intro-grid{gap:30px}.intro h1{font-size:clamp(3rem,6vw,4.8rem)}.hero-figure img{height:480px}.story-layout{gap:35px}.header-links{gap:14px}}
 @media(max-width:680px){.container{width:calc(100% - 36px)}.header-inner{min-height:72px}.brand img{width:44px;height:44px}.brand{font-size:13px}.brand span small{display:none}.header-links a:not(.nav-cta){display:none}.header-links .nav-cta{padding:9px 12px;font-size:12px}.intro{padding:36px 0 48px}.intro-grid,.story-layout,.offer-grid,.steps{grid-template-columns:1fr}.intro h1{font-size:clamp(3.1rem,12vw,4.6rem)}.hero-figure{margin-right:10px}.hero-figure:before{inset:10px -10px -10px 10px}.hero-figure img{height:365px}.philosophy{padding:18px 0}.philosophy-inner{gap:7px}.philosophy-inner div{font-size:.88rem;line-height:1.35;padding:0 5px}.section{padding:50px 0}.story .founder-intro{position:static}.offer:last-child{grid-column:auto;padding:23px}.offer{padding:23px}.steps{gap:14px}.footer-inner a{margin:0 14px 0 0}.actions a{flex:1 1 auto}.intro-copy{padding:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+[hidden]{display:none!important}.test-inquiry{max-width:650px;margin:24px auto 0;background:white;color:var(--ink);padding:24px;text-align:left;border-radius:4px}.test-inquiry h3{margin-bottom:10px}.test-inquiry p{color:var(--muted);font-size:.95rem}.test-inquiry form{display:grid;gap:14px}.test-inquiry label{display:block;font-weight:700}.test-inquiry input:not([type=checkbox]),.test-inquiry select,.test-inquiry textarea{width:100%;border:1px solid #8b9ba5;border-radius:3px;background:#fff;color:var(--ink);padding:10px;font:inherit;margin-top:5px;min-height:44px}.test-inquiry textarea{min-height:90px;resize:vertical}.test-inquiry .form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}.test-inquiry .consent{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;font-weight:400}.test-inquiry .consent input{margin-top:6px}.test-inquiry .form-status{margin:0;font-weight:700}.test-inquiry button:disabled{opacity:.6;cursor:not-allowed}.test-inquiry a{text-decoration:underline}.test-inquiry #campaign-challenge{max-width:100%;min-height:65px}.test-inquiry input:focus-visible,.test-inquiry textarea:focus-visible,.test-inquiry select:focus-visible{outline:3px solid #e78750;outline-offset:2px}@media(max-width:680px){.test-inquiry{padding:17px}.test-inquiry .form-row{grid-template-columns:1fr}}
 </style>
 </head>
 <body class="business-page">
@@ -104,6 +106,30 @@ No payment processing. No automatic inquiry submission.
       <h2>No pressure. No guessing. 100% transparency.</h2>
       <p>I believe a successful business relationship begins with a conversation, not a credit card. You won't be asked to pay before we've spoken and agreed on the right service for your business.</p>
       <p id="selectedService" role="status" aria-live="polite">Choose a service above or tell me about your business.</p>
+
+      <div id="campaign-test" class="test-inquiry" hidden>
+        <h3>Inquiry form — controlled test</h3>
+        <p>Test only. Use fictional contact details. No payment is collected. An inquiry is not an order.</p>
+        <form id="campaign-form" method="post">
+          <label>Assessment<select id="campaign-offer" name="offer" required>
+            <option value="">Choose an assessment</option>
+            <option value="gbp">Google Business Profile Assessment — $99</option>
+            <option value="website">Website &amp; Lead Generation Assessment — $149</option>
+            <option value="competitive">Competitive Intelligence Report — $149</option>
+            <option value="advertising">Advertising Performance Assessment — $199</option>
+            <option value="comprehensive">Comprehensive Business Growth Assessment — $249</option>
+          </select></label>
+          <div class="form-row"><label>Business name<input name="business" required maxlength="200" autocomplete="organization"></label><label>Your name<input name="name" required maxlength="120" autocomplete="name"></label></div>
+          <div class="form-row"><label>Email<input type="email" name="email" required maxlength="254" autocomplete="email"></label><label>Phone (optional)<input type="tel" name="phone" maxlength="50" autocomplete="tel"></label></div>
+          <label>Website (optional)<input type="url" name="website" maxlength="300" autocomplete="url" placeholder="https://example.com"></label>
+          <label>What would you like to discuss? (optional)<textarea name="message" maxlength="2000"></textarea></label>
+          <label class="consent"><input type="checkbox" name="permission" required><span>I agree that Global Concepts Media may contact me about this inquiry. This is not permission for unrelated marketing.</span></label>
+          <p>Inquiry details and campaign referral information are used to respond and evaluate the campaign. Cloudflare Turnstile helps prevent abuse. <a href="./privacy.html">Privacy policy</a>.</p>
+          <div id="campaign-challenge"></div>
+          <button type="submit" class="action" id="campaign-submit" disabled>Submit test inquiry</button>
+          <p class="form-status" id="campaign-status" role="status" aria-live="polite">Loading verification…</p>
+        </form>
+      </div>
       <div class="actions" style="justify-content:center">
         <a id="emailInquiry" href="mailto:andy@globalconceptsmedia.com?subject=Business%20Growth%20Solutions%20Inquiry">Email Andy about this service</a>
         <a class="outline" href="./contact.html">Visit our contact page</a>
@@ -115,7 +141,7 @@ No payment processing. No automatic inquiry submission.
 </main>
 <footer class="campaign-footer"><div class="container footer-inner"><span>© 2027 Global Concepts Media</span><div><a href="./index.html">Main website</a><a href="./case-studies.html">Case studies</a><a href="./privacy.html">Privacy</a></div></div></footer>
 <script>
-/* GCM Business Solutions | v1.1.0 | Preview: offer selection and email handoff only. */
+/* GCM Business Solutions | v1.2.0 | Controlled inquiry test; public email handoff unchanged. */
 (function(){
  const service=document.getElementById("selectedService");
  const email=document.getElementById("emailInquiry");
@@ -123,11 +149,55 @@ No payment processing. No automatic inquiry submission.
   document.querySelectorAll(".offer").forEach(c=>c.classList.toggle("selected",c===card));
   document.querySelectorAll(".interest").forEach(b=>b.setAttribute("aria-pressed",String(b.closest(".offer")===card)));
   const name=card.dataset.name;
+  if(window.gcmCampaignSelect)window.gcmCampaignSelect(card.dataset.offer);
   service.textContent="I'm interested in: "+name;
   email.href="mailto:andy@globalconceptsmedia.com?subject="+encodeURIComponent("Business Growth Solutions — "+name)+"&body="+encodeURIComponent("Hi Andy,\n\nI'm interested in the "+name+". Please contact me to discuss my business and next steps.\n\nBusiness name:\nWebsite:\nBest way to reach me:\n\nThank you.");
   document.getElementById("request").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
  }
  document.querySelectorAll(".interest").forEach(b=>{b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>select(b.closest(".offer")));});
+})();
+</script>
+
+<script>
+/* GCM Business Solutions | v1.2.0 | Test-only Turnstile inquiry integration */
+(function(){
+  const params=new URLSearchParams(location.search);
+  if(params.get("campaign-test")!=="1")return;
+  const panel=document.getElementById("campaign-test"),form=document.getElementById("campaign-form"),offer=document.getElementById("campaign-offer"),submit=document.getElementById("campaign-submit"),status=document.getElementById("campaign-status");
+  const keys={"google-profile":"gbp","website-leads":"website","competitors":"competitive","advertising":"advertising","growth":"comprehensive"};
+  const endpoint="https://gcm-campaign-intelligence.globalconceptsmediallc.workers.dev/inquiry";
+  const sitekey="0x4AAAAAAG2EXKHEj8C7KlMh";
+  let widget=null,challenge="",busy=false,finished=false;
+  const session=crypto.randomUUID(),key=crypto.randomUUID();
+  const setStatus=t=>status.textContent=t;
+  const setButton=()=>{submit.disabled=busy||finished||!challenge;};
+  window.gcmCampaignSelect=id=>{if(keys[id]&&!busy&&!finished)offer.value=keys[id];};
+  form.addEventListener("submit",async e=>{
+    e.preventDefault();
+    if(busy||finished||!challenge||!form.reportValidity())return;
+    busy=true;setButton();setStatus("Submitting test inquiry…");
+    const data=new FormData(form),payload={key,session,challenge,offer:data.get("offer"),business:data.get("business"),name:data.get("name"),email:data.get("email"),phone:data.get("phone"),website:data.get("website"),message:data.get("message"),permission:data.get("permission")==="on"};
+    for(const [field,param] of [["source","utm_source"],["medium","utm_medium"],["content","utm_content"]]){
+      const val=params.get(param);if(val&&/^[a-z0-9_-]{1,64}$/i.test(val))payload[field]=val;
+    }
+    const token=params.get("token");if(token&&/^[A-Za-z0-9_-]{32,128}$/.test(token))payload.token=token;
+    const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),20000);
+    try{
+      const response=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload),signal:controller.signal,credentials:"omit",referrerPolicy:"no-referrer"});
+      const result=await response.json();
+      if(response.ok&&result.ok===true){finished=true;form.reset();setStatus("Test inquiry accepted. The database record still needs to be verified.");}
+      else if(response.status===503)setStatus("Test intake is unavailable or disabled. No success confirmed. Please retry after configuration is verified.");
+      else if(response.status===403)setStatus("Verification was not accepted. Please verify again and retry.");
+      else setStatus("Test inquiry was not accepted. Check the fields and try again.");
+    }catch{setStatus("No confirmation received. Retry this same inquiry to avoid duplicate records.");}
+    finally{clearTimeout(timeout);busy=false;challenge="";setButton();if(widget!==null&&!finished)window.turnstile.reset(widget);}
+  });
+  panel.hidden=false;
+  window.gcmCampaignTurnstileReady=function(){
+    try{widget=window.turnstile.render("#campaign-challenge",{sitekey,action:"campaign",theme:"light",size:"flexible",callback:t=>{challenge=t;setButton();if(!busy&&!finished&&status.textContent==="Loading verification…")setStatus("Verification ready.");},"expired-callback":()=>{challenge="";setButton();if(!busy&&!finished)setStatus("Verification expired. Please verify again.");},"error-callback":()=>{challenge="";setButton();if(!busy&&!finished)setStatus("Verification unavailable. Try refreshing the page.");}});}
+    catch{setStatus("Verification could not load. Please refresh the page.");}
+  };
+  const script=document.createElement("script");script.src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=gcmCampaignTurnstileReady";script.async=true;script.onerror=()=>setStatus("Verification could not load. Please refresh the page.");document.head.appendChild(script);
 })();
 </script>
 </body>
